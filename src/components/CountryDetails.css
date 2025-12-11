@@ -1,0 +1,67 @@
+
+.details-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 40px 20px;
+  max-width: 800px;
+  margin: 0 auto;
+  color: #fff;
+  text-align: center;
+  animation: slideIn 0.5s ease-out;
+}
+
+.details-page img {
+  width: 300px;
+  height: auto;
+  border-radius: 10px;
+  margin-bottom: 25px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.4);
+}
+
+.details-page h1 {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.details-page p {
+  font-size: 1.1rem;
+  margin: 8px 0;
+}
+
+.details-page strong {
+  color: #ffdb5b;
+}
+
+/* Border country links */
+.details-page a {
+  color: #ffd86f;
+  font-weight: bold;
+  text-decoration: none;
+  padding: 3px 5px;
+  transition: 0.2s ease;
+}
+
+.details-page a:hover {
+  color: #fff2a3;
+  text-decoration: underline;
+}
+
+/* Fix layout spacing on top */
+.filter {
+  margin-bottom: 40px;
+}
+
+/* Optional: Smooth entrance animation */
+@keyframes detailsFade {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
